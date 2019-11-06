@@ -1,8 +1,8 @@
 Kreytricks is maintained by it's community so this document is made to make contribution and maintainance easier
 
-### Helper functions
+## Helper functions
 
-#### w_workaround_winebug
+### w_workaround_winebug
 Is used to apply workaround if winebug affects used wine
 
 ```sh
@@ -12,7 +12,7 @@ if w_workaround_wine_bug 45680 "Upgrade to 3.18 for win64 support" ,3.18; then
 fi
 ```
 
-#### w_try
+### w_try
 w_try is used to terminate a program
 
 ```sh
