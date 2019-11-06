@@ -19,3 +19,11 @@ w_try is used to terminate a program
 # use w_die if tar returns false
 w_try tar -Jxf "${W_CACHE}/${W_PACKAGE}/${faudio_archive}"
 ```
+
+### w_die
+Exit program if invoked
+
+```sh
+# exits if used
+w_die "Exit here"
+```
