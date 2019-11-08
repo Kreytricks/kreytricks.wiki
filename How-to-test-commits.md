@@ -13,7 +13,6 @@ You are going to need `git` (https://git-scm.com/) which should be available on 
 
 ##### Identify yourself for git
 ```sh
-# 
 git config --global user.name  "John Doe"
 git config --global user.email "johndoe@example.com"
 ```
@@ -76,11 +75,36 @@ git remote add name git-url
 git worktree=path/to/git/dir remote add name git-url
 ```
 
-After you've added an expected 'remote' you
+After you've added an expected 'remote' you can fetch commits from that remote assuming that your branch has same history as branch 
+```sh
+# Pull 'branch' from 'name' (which is identifier for 'remote') in your current working directory and your current branch
+git pull name branch
+# Pull 'branch' from 'name' (which is identifier for 'remote') in path/to/git/dir and your current branch
+git worktree=path/to/git/dir pull name branch-on-remote
+```
+
+If 'history' in your git directory is different from 'branch' from your selected 'remote' you need to use `git merge` (https://git-scm.com/docs/git-merge)
+```sh
+# Merge branch on remote to your current branch in your current working directory
+git merge remote branch-on-remote
+# Merge branch on remote to your current branch in path/to/git/dir
+git workdir=path/to/git/dir merge remote branch-on-remote
+```
+
+Or if you need to merge a commit
+```sh
+# Merge commit from all your known remotes in your current working directory
+git merge --commit commit
+```
+
+#### Test your commit
+```sh
+# Invokes load_name_of_function() from path/to/git/dir/usr/src/winetricks with windows environment set on value of WINEPREFIX
+WINEPREFIX="path/to/somewhere/in/system/where/we/are/going/to/make/a/new/windows/environment" path/to/git/dir/usr/src/winetricks name_of_function
+```
 
 
 # TODO: 
-- Test
 - What are branches
 - What are commits
 - What is cherry-picking
