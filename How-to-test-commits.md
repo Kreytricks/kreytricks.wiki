@@ -1,6 +1,32 @@
 This documentation is made for testers as a reference on getting the required commit for testing.
 
 
+## References
+These are references used in this wikipage
+
+
+#### What are commits
+Commits are used for indexing of file changes where each commit is assigned to a branch
+
+#### What are branches
+Branches are used as a collection of commits for example for file that contains
+```
+Hello world
+```
+
+We can assign this to a branch named 'master' and from there making a sub-branches using `git checkout -b sub-branch`
+
+if anything changes in branch named master the change will be present in sub-branch as well, but if sub-branch changes the change won't be available in master unless it is pushed in.
+
+#### What is cherry-picking
+Cherry-picking is used to work with commits from any branch
+
+#### What is cloning
+Cloning is basically downloading repository's content in your local system for git to work with
+
+#### What is git-url
+kreytricks-defined definition for hyperlinks used by git
+
 ## Preparation
 
 ### GIT
@@ -97,16 +123,8 @@ Or if you need to merge a commit
 git merge --commit commit
 ```
 
-#### Test your commit
+#### Test expected commit
 ```sh
 # Invokes load_name_of_function() from path/to/git/dir/usr/src/winetricks with windows environment set on value of WINEPREFIX
 WINEPREFIX="path/to/somewhere/in/system/where/we/are/going/to/make/a/new/windows/environment" path/to/git/dir/usr/src/winetricks name_of_function
 ```
-
-
-# TODO: 
-- What are branches
-- What are commits
-- What is cherry-picking
-- What is cloning
-- What is git-url
