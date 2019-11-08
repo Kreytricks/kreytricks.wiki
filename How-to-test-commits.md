@@ -1,3 +1,7 @@
+This is stub documentation, feel free to contribute
+
+---
+
 This documentation is made for testers as a reference on getting the required commit for testing.
 
 
@@ -39,7 +43,9 @@ You are going to need `git` (https://git-scm.com/) which should be available on 
 
 ##### Identify yourself for git
 ```sh
+# Set your name used by git on John Doe
 git config --global user.name  "John Doe"
+# Set your email used by git on johndoe@example.com
 git config --global user.email "johndoe@example.com"
 ```
 
