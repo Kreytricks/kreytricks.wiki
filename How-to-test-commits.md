@@ -13,10 +13,7 @@ These are references used in this wikipage
 Commits are used for indexing of file changes where each commit is assigned to a branch
 
 #### What are branches
-Branches are used as a collection of commits for example for file that contains
-```
-Hello world
-```
+Branches are used as a collection of commits for example git directory with any file
 
 We can assign this to a branch named 'master' and from there making a sub-branches using `git checkout -b sub-branch`
 
