@@ -9,4 +9,4 @@ Compatibility layer manager which makes it easier to run windows applications ou
 ## What is WINEPREFIX?
 Wine is using wineprefixes (by default in $HOME/.wine) which are sandboxed environment (with access to unix environment through mounted drive) to be used by windows applications.
 
-wine is checking for wineprefix on each invokation of wine that requires wine runtime and if wineprefix is not present it creates it in the value of "WINEPREFIX" variable.
+wine is checking for wineprefix on each invokation of wine that requires wine runtime and if wineprefix is not present it creates it in the value of "WINEPREFIX" environment variable.
