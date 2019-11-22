@@ -13,6 +13,8 @@ This is stub documentation, contributions are welcomed.
 
 ## Basics
 - You have to change directory to your git directory for it to accept git commands unless you are using `git worktree=path/to/git/dir commands`
+- git is using remotes to manipulate commits where `origin` is default remote
+- Changes on remotes are differenciated in branches where `master` is default branch
 
 ## 1) Fork repository
 Forking is done on github gui
