@@ -80,5 +80,9 @@ Open up gitub and use a GUI to make a merge request:
 <img width="966" alt="image" src="https://user-images.githubusercontent.com/11302521/69427881-4aa2dc80-0d30-11ea-92cb-6a4493310b3f.png">
 
 Make sure that you are merging from correct repository and branch to correct repository and branch.
+<img width="860" alt="image" src="https://user-images.githubusercontent.com/11302521/69484241-3f83a580-0e31-11ea-821c-717c3d2ff4ac.png">
+
+Please review commits before merging we are ideally expecting one commit per change
+<img width="827" alt="image" src="https://user-images.githubusercontent.com/11302521/69484259-6f32ad80-0e31-11ea-87f6-174d212656a7.png">
 
 Ideally make a description that is sensible to others to know what are you changing and why
