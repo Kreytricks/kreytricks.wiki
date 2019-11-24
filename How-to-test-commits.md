@@ -8,6 +8,8 @@ This documentation is made for testers as a reference on getting the required co
 ## References
 These are references used in this wikipage
 
+#### What is git?
+Software created by Linus Torvalds used to manage repositories of software
 
 #### What are commits
 Commits are used for indexing of file changes where each commit is assigned to a branch
